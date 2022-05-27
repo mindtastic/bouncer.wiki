@@ -1,0 +1,10 @@
+Welcome to the bouncer wiki! This is the documentation for Mindtastic's authentication service with [Ory Kratos](https://www.ory.sh/docs/kratos/).
+This Wiki will be updated continuously.
+
+### Introduction
+
+If you want to learn more about Ory Kratos, see the official [documentation](https://www.ory.sh/docs/kratos/).
+
+### Authentication Flows
+
+There differences between integration with browser clients (React.js) and API clients (React Native). See the respective wiki pages for more information.
