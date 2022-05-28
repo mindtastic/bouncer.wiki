@@ -9,7 +9,7 @@ This page describes the integration with Kratos for clients with a browser (e.g.
 
 ## Flow Description
 
-![](https://github.com/mindtastic/bouncer/blob/docs/auth-flows/docs/images/kratos-browser-flow.PNG)
+![](https://github.com/mindtastic/bouncer/blob/main/docs/images/kratos-browser-flow.PNG)
 
 ## Major Endpoints
 
