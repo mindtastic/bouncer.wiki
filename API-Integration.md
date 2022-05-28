@@ -10,7 +10,7 @@ This page describes the integration with Kratos for API clients (e.g. **React Na
 
 ## Flow Description
 
-![](https://github.com/mindtastic/bouncer/blob/docs/auth-flows/docs/images/kratos-api-flow.PNG)
+![](https://github.com/mindtastic/bouncer/blob/main/docs/images/kratos-api-flow.PNG)
 
 ## Major Endpoints
 
