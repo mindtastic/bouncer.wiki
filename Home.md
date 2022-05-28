@@ -8,3 +8,9 @@ If you want to learn more about Ory Kratos, see the official [documentation](htt
 ### Authentication Flows
 
 There differences between integration with browser clients (React.js) and API clients (React Native). See the respective wiki pages for more information.
+
+### Connection
+
+The service is reachable on the live cluster at
+
+`tbd`
