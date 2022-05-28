@@ -13,6 +13,10 @@ This page describes the integration with Kratos for clients with a browser (e.g.
 
 ## Major Endpoints
 
+_Note:_ Flow initialization will return a HTTP '303 - See Other' response. To receive the payload in JSON format with a 200 status code, pass the header:
+
+`Accept: application/json`
+
 ### User Registration
 
 Initialize flow:
