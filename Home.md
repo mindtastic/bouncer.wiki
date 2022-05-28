@@ -9,6 +9,9 @@ If you want to learn more about Ory Kratos, see the official [documentation](htt
 
 There are differences between integration with browser clients (ReactJS) and API clients (React Native). See the respective wiki pages for more information.
 
+* [Browser Integration](https://github.com/mindtastic/bouncer/wiki/Browser-Integration)
+* [API Integration](https://github.com/mindtastic/bouncer/wiki/API-Integration)
+
 ### Connection
 
 The service is reachable on the live cluster at
