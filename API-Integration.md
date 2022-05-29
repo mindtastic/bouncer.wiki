@@ -21,12 +21,14 @@ Returned payload will be in JSON format.
 
 ### User Registration
 
-Initialize flow:
+**Initialize flow:**
+
 _Mobile Application makes a request to the flow's initialization endpoint. Status 200 ok is returned, with an application/json payload. The client uses this information to render the UI, see example react snipped: [form-rendering](https://www.ory.sh/docs/kratos/self-service#form-rendering-2)
 
 `GET /self-service/registration/api`
 
-Submit registration:
+**Submit registration:**
+
 Allows the creation of a new user by submitting the registration form formatted and send as Content-Type: application/json to the following endpoint.
 
 `POST /self-service/registration?flow=<flowId>`
@@ -35,12 +37,14 @@ On success, that endpoint should return HTTP 200 Status OK response with the suc
 
 ### User Login
 
-Initialize flow:
+**Initialize flow:**
+
 Initializes the Login Flow by requesting a valid flow ID. The_ method: password _ should be part of the payload. Status 200 ok is returned, with an application/json payload to render the UI. 
 
 `GET /self-service/login/api`
 
-Submit login:
+**Submit login:**
+
 Allows user login by submitting the login form as application/json attached payload to the following endpoint.
 
 `POST /self-service/login?flow=<flowId>`
