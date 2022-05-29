@@ -48,6 +48,6 @@ Allows user login by submitting the login form as application/json attached payl
 For API Clients, Ory Kratos _responds with a JSON payload_ which includes the identity which just authenticated, the **session**, and the Ory Kratos ** Session Token** .
 
 ### User Logout 
-To revoke a Session Token the logout API endpoint must be called. 
+To revoke a Session Token the logout API endpoint must be called. [Docs](https://www.ory.sh/docs/kratos/reference/api#operation/submitSelfServiceLogoutFlowWithoutBrowser).
 
-`DELETE self-service/logout/[api]((https://www.ory.sh/docs/kratos/reference/api#operation/submitSelfServiceLogoutFlowWithoutBrowser)) `
+`DELETE self-service/logout/api `
