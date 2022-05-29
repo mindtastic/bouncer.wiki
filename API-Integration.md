@@ -50,4 +50,4 @@ For API Clients, Ory Kratos _responds with a JSON payload_ which includes the id
 ### User Logout 
 To revoke a Session Token the logout API endpoint must be called. 
 
-`DELETE [self-service/logout/api]`
+`DELETE self-service/logout/[api]((https://www.ory.sh/docs/kratos/reference/api#operation/submitSelfServiceLogoutFlowWithoutBrowser)) `
