@@ -9,7 +9,10 @@ This page describes the integration with Kratos for API clients (e.g. **React Na
 * The API integration is not capable of implementing social sign in as of now. (If you find a way to store cookies, you can try to use the browser flow)
 
 ## Flow Description
-
+Stages of the API flow:
+1. **Initialization** _without redirect_ and _cookies_;
+2. **Form rendering** using for example native iOS, Android, ... components;
+3. **Form submission** as _application/json_ and _payload validation_.
 ![](https://github.com/mindtastic/bouncer/blob/main/docs/images/kratos-api-flow.PNG)
 
 ## Major Endpoints
