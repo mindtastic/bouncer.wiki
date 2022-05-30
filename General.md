@@ -16,4 +16,4 @@ There are differences between integration with browser clients (ReactJS) and API
 
 The service is reachable on the live cluster at
 
-`tbd`
+`auth.api.live.mindtastic.lol`
