@@ -39,7 +39,7 @@ On success, that endpoint should return HTTP 200 Status OK response with the suc
 
 **Initialize flow:**
 
-Initializes the Login Flow by requesting a valid flow ID. The_ method: password _ should be part of the payload. Status 200 ok is returned, with an application/json payload to render the UI. 
+Initializes the Login Flow by requesting a valid flow ID. The _ method: password _ should be part of the payload. Status 200 ok is returned, with an application/json payload to render the UI. 
 
 `GET /self-service/login/api`
 
@@ -49,7 +49,7 @@ Allows user login by submitting the login form as application/json attached payl
 
 `POST /self-service/login?flow=<flowId>`
 
-For API Clients, Ory Kratos _responds with a JSON payload_ which includes the identity which just authenticated, the **session**, and the Ory Kratos ** Session Token** .
+For API Clients, Ory Kratos _responds with a JSON payload_ which includes the identity which just authenticated, the **session**, and the Ory Kratos **Session Token** .
 
 ### User Logout 
 To revoke a Session Token the logout API endpoint must be called. [Docs](https://www.ory.sh/docs/kratos/reference/api#operation/submitSelfServiceLogoutFlowWithoutBrowser).
