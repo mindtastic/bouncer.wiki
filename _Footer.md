@@ -1,1 +1,1 @@
-If there are any questions, contact @ldb or @theEpsilon or open an issue.
+If there are any questions, contact @ldb, @zuse168 or @theEpsilon or open an issue.
